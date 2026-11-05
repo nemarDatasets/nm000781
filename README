@@ -1,0 +1,59 @@
+# Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Data collected for article "Examining the hemodynamic response during perception of noise-vocoded speech and speech in background noise: An image-based fNIRS study" Defenderfer et
+
+## Source
+
+- Repository: mendeley (mendeley:4cjgvyg5p2)
+- Dataset DOI: https://doi.org/10.17632/4cjgvyg5p2
+- URL: https://data.mendeley.com/datasets/4cjgvyg5p2
+- Creators (repository metadata): Defenderfer, Jessica
+- Publication year: 2019
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1016/j.neuroimage.2021.118385 (Frontotemporal activation differs between perception of simulated cochlear implant speech and speech in background noise: An image-based fNIRS study) [paper link (confirmed, reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 38 of 38 selected (nirs files in the release); subjects: 38; total duration: 23.241 h.
+- fNIRS recording files found by the census, by format: {'nirs': 38}. Only the nirs files were converted.
+- Tasks (BIDS task labels): speechperception.
+- Wavelengths (census, nm): 690; 830.
+- Signal type (census): raw CW intensity (Homer .nirs d).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1064}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 38 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Thirty-nine adults (mean age 24.76 years, 21 females) participated in the study."
+- Paper text on age range (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Participants were between the ages of 18 to 30 years old, right-handed, native English-speakers, and passed a hearing screening with auditory thresholds better "
+- Paper text on mean age (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Thirty-nine adults (mean age 24.76 years, 21 females) participated in the study."
+- Paper text on sex split (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Thirty-nine adults (mean age 24.76 years, 21 females) participated in the study."
+
+## Conversion
+
+- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 38 of 38 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; events from rising edges of analog aux trigger rows (s is empty in the source): onset = first sample above 1.5 (source aux units); trial_type aux<k> = aux row k.
+
+## Optode positions
+
+- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
+- Census position class: (c) 2D layout only.
+
+## Events
+
+- 14719 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Homer s is empty in these files; events are the rising edges of the analog pulse channels aux 1 and aux 2 (about 195 and 194 pulses per recording, threshold 1.5 V). The source does not label the two channels; trial_type aux1/aux2 is the column, not the stimulus condition.
+
+## Known gaps
+
+- The release has 38 recordings; the paper reports 39 participants..
+- The condition of each trial (vocoded speech / speech in noise levels) is not stored in the fNIRS files..
+

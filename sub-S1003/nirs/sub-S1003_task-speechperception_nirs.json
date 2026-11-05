@@ -1,0 +1,9 @@
+{
+  "TaskName": "speechperception",
+  "SamplingFrequency": 25.0,
+  "NIRSChannelCount": 28,
+  "NIRSSourceOptodeCount": 4,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 2201.0,
+  "RecordingType": "continuous"
+}
