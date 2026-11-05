@@ -1,9 +1,39 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during perception of vocoded and noisy speech in adults (Defenderfer et al. 2021)",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adults listening to noise-vocoded (simulated cochlear implant) speech and speech in background noise. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release that accompanies a NeuroImage study of frontotemporal hemodynamic responses. Recordings use two wavelengths (690 and 830 nm) and include events derived from analog trigger channels.",
+  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 690 and 830 nm during a speech perception task. Homer .nirs files were converted to SNIRF 1.1. Events were derived from rising edges of analog auxiliary trigger channels. Participants were right-handed native English speakers aged 18-30 who passed a hearing screening.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Defenderfer, Jessica": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "noise-vocoded speech"
+    },
+    {
+      "term": "cochlear implant simulation"
+    },
+    {
+      "term": "background noise"
+    },
+    {
+      "term": "frontotemporal cortex"
+    },
+    {
+      "term": "Cochlear Implants",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/4cjgvyg5p2",
@@ -26,45 +56,24 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "466 MB (39 files)"
+    "892 MB (77 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".nirs",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "Continuous-wave fNIRS recordings from 38 adults performing a speech perception task with noise-vocoded (simulated cochlear implant) speech and speech in background noise. Data were collected at two wavelengths (690 and 830 nm) and converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release. Events are derived from analog trigger channels, and trial conditions are not stored in the files.",
-  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 690 and 830 nm during an event-related speech perception task. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Events were extracted from rising edges of analog auxiliary trigger channels.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "speech perception"
-    },
-    {
-      "term": "noise-vocoded speech"
-    },
-    {
-      "term": "background noise"
-    },
-    {
-      "term": "cochlear implant simulation"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "65764b127cf7f6019cdb6a3e1fac521835303e3ad1250b8f066a3b8d275c8572"
+  "source_hash": "59ff2dc4d66a993576920c3169d63142839165f43829504c1ed15464c8a468ce"
 }
