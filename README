@@ -57,3 +57,9 @@ Data collected for article "Examining the hemodynamic response during perception
 - The release has 38 recordings; the paper reports 39 participants..
 - The condition of each trial (vocoded speech / speech in noise levels) is not stored in the fNIRS files..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/mendeley_4cjgvyg5p2/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.neuroimage.2021.118385

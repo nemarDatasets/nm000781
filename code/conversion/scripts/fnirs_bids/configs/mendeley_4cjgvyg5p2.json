@@ -1,0 +1,20 @@
+{
+ "formats": [
+  "nirs"
+ ],
+ "subject_regex": "/?(S\\d{4})_run\\d+\\.nirs$",
+ "subjects_expected": 38,
+ "subjects_evidence": "38 files S1001_run01.nirs ... S1040_run01.nirs (codes 1002 and 1015 absent); paper reports 39 participants",
+ "task": "speechperception",
+ "stim_from_aux": true,
+ "aux_columns": [
+  1,
+  2
+ ],
+ "aux_threshold": 1.5,
+ "events_note": "Homer s is empty in these files; events are the rising edges of the analog pulse channels aux 1 and aux 2 (about 195 and 194 pulses per recording, threshold 1.5 V). The source does not label the two channels; trial_type aux1/aux2 is the column, not the stimulus condition.",
+ "known_gaps": [
+  "The release has 38 recordings; the paper reports 39 participants.",
+  "The condition of each trial (vocoded speech / speech in noise levels) is not stored in the fNIRS files."
+ ]
+}

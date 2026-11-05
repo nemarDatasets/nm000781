@@ -1,0 +1,18 @@
+{
+ "id": "mendeley_4cjgvyg5p2",
+ "cid": "mendeley:4cjgvyg5p2",
+ "decision": "convert",
+ "reason": "",
+ "family": "homer_nirs",
+ "fam_order": "2",
+ "hours": "23.24",
+ "participants": "38",
+ "format": "nirs",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.45",
+ "n_files": "38",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/4cjgvyg5p2",
+ "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study"
+}
