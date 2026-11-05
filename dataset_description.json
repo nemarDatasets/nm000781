@@ -1,5 +1,5 @@
 {
-  "Name": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
+  "Name": "fNIRS during perception of vocoded and noisy speech in adults (Defenderfer et al. 2021)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
