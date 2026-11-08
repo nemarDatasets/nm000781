@@ -5,5 +5,8 @@
   "NIRSSourceOptodeCount": 4,
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 2209.0,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "TechEn",
+  "ManufacturersModelName": "CW7",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to T3, F3, F7, over left inferior frontal gyrus, left superior temporal gyrus (see README)"
 }
