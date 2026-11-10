@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during perception of vocoded and noisy speech in adults (Defenderfer et al. 2021)",
-  "description": "Continuous-wave fNIRS recordings from 38 adults listening to sentences in quiet, in background noise, and as noise-vocoded speech that simulates cochlear implant processing. Signals were acquired over left frontal and temporal cortex with a TechEn CW7 system (690 and 830 nm, 25 Hz). This is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release that accompanies the NeuroImage article by Defenderfer et al. (2021).",
-  "methods_description": "Raw continuous-wave intensity was recorded with a TechEn CW7 system using 4 sources and 8 detectors (13 long and 1 short channel) at 690 and 830 nm and 25 Hz. The probe covered left inferior frontal gyrus and superior temporal regions, placed relative to the 10-20 system. Event markers are rising edges of analog trigger channels. Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adults listening to sentences in quiet, in background noise, and as noise-vocoded (simulated cochlear implant) speech. Data were acquired with a TechEn CW7 system (690 and 830 nm, 25 Hz) over left frontal and temporal cortex, and are converted to BIDS-NIRS (SNIRF). The data support investigation of frontotemporal hemodynamic responses to degraded speech.",
+  "methods_description": "fNIRS was recorded with a TechEn CW7 continuous-wave system (4 sources, 8 detectors, 13 long and 1 short channel, 690/830 nm, 25 Hz) placed over left frontal and temporal cortex relative to the 10-20 system. Participants performed a sentence recognition task with speech in quiet, speech in background noise, and noise-vocoded speech. Events were derived from analog trigger channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,14 +26,9 @@
       "term": "background noise"
     },
     {
-      "term": "Cochlear Implants",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
-    },
-    {
-      "term": "Speech Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -77,5 +72,11 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "9ec5e0342cfd4e0003f24705a700e874137133c8606d80bb0ab945697d919368"
+  "funding_references": [
+    {
+      "funder_name": "NIH",
+      "award_number": "R01HD092484"
+    }
+  ],
+  "source_hash": "3df3a46d895747cd6f8e8c461a7e2f7093daa1bb1c0b6b9b6f28d6abb965ed45"
 }
