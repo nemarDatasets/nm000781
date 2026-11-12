@@ -1,0 +1,28 @@
+{
+  "NIRSCoordinateSystem": "fsaverage",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's talairach.xfm is the identity, so these are also MNI305 coordinates; MNI152 coordinates reported by a source were used as reported (MNI152 and MNI305 differ by a few millimetres).",
+  "NIRSCoordinateProcessingDescription": "T5: heuristic: 2D layout anchored at the stated region (T5 anchored): x/y of constant-z 3D positions, physical scale: 1 mm of layout = 1 mm of arc (LengthUnit mm); 12 optodes (1 patch(es) kept as one rigid layout at the mean of the left-side anchors): anchor F7+T7, moved 40 mm towards the vertex (face/neck limit); exponential map of the scalp at each anchor (1 mm of layout = 1 mm along the scalp, +x subject's right, +y along the meridian towards the nasion), projected onto the fsaverage scalp; stated families frontal,temporal, share of optodes in them 0.5",
+  "ProvenanceTier": "T5",
+  "Heuristic": true,
+  "MontageID": "m5811e931f5f9e9df",
+  "MontageChannels": "montages/m5811e931f5f9e9df_channels.tsv",
+  "RecordingsDescribed": 1,
+  "MontagesAmongRecordings": 1,
+  "SourceOptodesFile": "sub-S1027/nirs/sub-S1027_optodes.tsv",
+  "SourceCoordsystemFile": "sub-S1027/nirs/sub-S1027_coordsystem.json",
+  "SourceNIRSCoordinateSystem": "Other",
+  "SourceRecording": "sub-S1024/nirs/sub-S1024_task-speechperception_nirs.snirf",
+  "TransformRecordingUnitsToFsaverageMm": null,
+  "TransformNote": "no single affine (2D layout mapped onto the scalp, or template positions)",
+  "UnitCheck": {
+    "status": "declared",
+    "multiplier": 1.0,
+    "near_median_mm": 30.0,
+    "median_mm": 30.017,
+    "frac_short": 0.0714
+  },
+  "SdDistanceProvenance": "recording positions, LengthUnit mm",
+  "FitRMSmm": null,
+  "GeneratedBy": "geomd0_v29"
+}
