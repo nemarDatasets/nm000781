@@ -1,3 +1,8 @@
+1.0.7
+  - Name changed to "fNIRS frontotemporal responses to clear, noise-vocoded and noisy speech in adults (Defenderfer et al. 2021)" (was "fNIRS during perception of vocoded and noisy speech in adults (Defenderfer et al. 2021)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.6
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
