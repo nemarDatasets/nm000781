@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during perception of vocoded and noisy speech in adults (Defenderfer et al. 2021)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adults listening to sentences in quiet, in background noise, and as noise-vocoded (simulated cochlear implant) speech. Data were acquired with a TechEn CW7 system (690 and 830 nm, 25 Hz) over left frontal and temporal cortex, and are converted to BIDS-NIRS (SNIRF). The data support investigation of frontotemporal hemodynamic responses to degraded speech.",
-  "methods_description": "fNIRS was recorded with a TechEn CW7 continuous-wave system (4 sources, 8 detectors, 13 long and 1 short channel, 690/830 nm, 25 Hz) placed over left frontal and temporal cortex relative to the 10-20 system. Participants performed a sentence recognition task with speech in quiet, speech in background noise, and noise-vocoded speech. Events were derived from analog trigger channels.",
+  "title": "fNIRS frontotemporal responses to clear, noise-vocoded and noisy speech in adults (Defenderfer et al. 2021)",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adults who listened to sentences presented in quiet, in background noise, and as noise-vocoded (simulated cochlear implant) speech. Probes covered left frontal and temporal cortex. The data were collected to examine frontotemporal hemodynamic responses to degraded speech. Recordings are converted to BIDS-NIRS (SNIRF) from the original Mendeley Data release.",
+  "methods_description": "Recordings were acquired with a TechEn CW7 continuous-wave system (4 sources, 8 detectors, 690 and 830 nm, 25 Hz), giving 13 long channels and 1 short channel over left frontal and temporal cortex. Participants performed a sentence recognition task. Homer .nirs files were converted to SNIRF 1.1, with events derived from rising edges of the analog trigger channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,7 @@
       "term": "background noise"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "frontotemporal cortex"
     }
   ],
   "related_identifiers": [
@@ -53,6 +51,12 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "NIH",
+      "award_number": "R01HD092484"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -72,11 +76,5 @@
     ".tsv",
     ".txt"
   ],
-  "funding_references": [
-    {
-      "funder_name": "NIH",
-      "award_number": "R01HD092484"
-    }
-  ],
-  "source_hash": "3df3a46d895747cd6f8e8c461a7e2f7093daa1bb1c0b6b9b6f28d6abb965ed45"
+  "source_hash": "0d078d11d43d8a402e4602df213a601907c0434d07fcee4fa9b9044ad6760362"
 }
