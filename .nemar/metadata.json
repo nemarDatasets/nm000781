@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS frontotemporal responses to clear, noise-vocoded and noisy speech in adults (Defenderfer et al. 2021)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults who listened to clear speech, noise-vocoded speech (simulating cochlear implant input) and speech in background noise. Continuous-wave fNIRS was recorded over left frontal and temporal cortex to examine frontotemporal hemodynamic responses during speech perception. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW7 system (4 sources, 8 detectors, 690 and 830 nm, 25 Hz). The montage had 13 long channels and 1 short channel over left inferior frontal gyrus and left superior temporal regions, placed relative to the 10-20 system. Participants performed sentence recognition in quiet, in background noise and with noise-vocoded speech. Events were extracted from the rising edges of analog trigger channels.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults listening to clear speech, noise-vocoded speech that simulates cochlear implant processing, and speech in background noise. Recordings were made with a continuous-wave system covering left frontal and temporal cortex at 690 and 830 nm. The data were converted to BIDS-NIRS (SNIRF) from the public Mendeley release and support investigation of frontotemporal hemodynamic responses during degraded speech perception.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW7 system (4 sources, 8 detectors, 690/830 nm, 25 Hz). The probe covered left inferior frontal gyrus and superior temporal regions, positioned relative to the 10-20 system. Participants performed sentence recognition in quiet, in background noise, and with noise-vocoded speech. Events were derived from analog trigger channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -81,5 +81,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "8834c2c40c19ae80d8640117866eed77acbf44b4dce2d531d6c2fef8a41b2220"
+  "source_hash": "d19a25c0c854a7ddc83e37a2c40548474ac19a88fc0bd30a53d2360f53c0178c"
 }
