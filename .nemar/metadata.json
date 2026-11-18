@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS frontotemporal responses to clear, noise-vocoded and noisy speech in adults (Defenderfer et al. 2021)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults listening to clear speech, noise-vocoded speech that simulates cochlear implant processing, and speech in background noise. Recordings were made with a continuous-wave system covering left frontal and temporal cortex at 690 and 830 nm. The data were converted to BIDS-NIRS (SNIRF) from the public Mendeley release and support investigation of frontotemporal hemodynamic responses during degraded speech perception.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW7 system (4 sources, 8 detectors, 690/830 nm, 25 Hz). The probe covered left inferior frontal gyrus and superior temporal regions, positioned relative to the 10-20 system. Participants performed sentence recognition in quiet, in background noise, and with noise-vocoded speech. Events were derived from analog trigger channels.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults listening to sentences presented as clear speech, noise-vocoded speech (simulating cochlear implant input), and speech in background noise. Continuous-wave data (690 and 830 nm, 25 Hz) were acquired over left frontal and temporal cortex and converted to BIDS-NIRS (SNIRF) from the original public Mendeley release. The data support investigation of frontotemporal hemodynamic responses to degraded speech. Known limitations: the release contains 38 recordings while the associated paper reports 39 participants, and the per-trial condition labels are not stored in the fNIRS files. Events are derived from analog trigger channels (aux1/aux2) and do not identify the stimulus condition.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW7 system (4 sources, 8 detectors, 13 long and 1 short channel, 690/830 nm, 25 Hz) over left frontal and temporal cortex, positioned relative to the 10-20 system. Participants performed sentence recognition in quiet, in background noise, and with noise-vocoded speech. Homer .nirs files were converted to SNIRF, with events derived from analog trigger channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -81,5 +81,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "d19a25c0c854a7ddc83e37a2c40548474ac19a88fc0bd30a53d2360f53c0178c"
+  "source_hash": "002d868cbfc55e0e33c52e5b5cd269594097fa07c386eb348b53783c492587b9"
 }
