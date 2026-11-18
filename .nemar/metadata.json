@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS frontotemporal responses to clear, noise-vocoded and noisy speech in adults (Defenderfer et al. 2021)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adults who listened to sentences presented in quiet, in background noise, and as noise-vocoded (simulated cochlear implant) speech. Probes covered left frontal and temporal cortex. The data were collected to examine frontotemporal hemodynamic responses to degraded speech. Recordings are converted to BIDS-NIRS (SNIRF) from the original Mendeley Data release.",
-  "methods_description": "Recordings were acquired with a TechEn CW7 continuous-wave system (4 sources, 8 detectors, 690 and 830 nm, 25 Hz), giving 13 long channels and 1 short channel over left frontal and temporal cortex. Participants performed a sentence recognition task. Homer .nirs files were converted to SNIRF 1.1, with events derived from rising edges of the analog trigger channels.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults who listened to clear speech, noise-vocoded speech (simulating cochlear implant input) and speech in background noise. Continuous-wave fNIRS was recorded over left frontal and temporal cortex to examine frontotemporal hemodynamic responses during speech perception. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW7 system (4 sources, 8 detectors, 690 and 830 nm, 25 Hz). The montage had 13 long channels and 1 short channel over left inferior frontal gyrus and left superior temporal regions, placed relative to the 10-20 system. Participants performed sentence recognition in quiet, in background noise and with noise-vocoded speech. Events were extracted from the rising edges of analog trigger channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,6 +27,11 @@
     },
     {
       "term": "frontotemporal cortex"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -76,5 +81,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "0d078d11d43d8a402e4602df213a601907c0434d07fcee4fa9b9044ad6760362"
+  "source_hash": "8834c2c40c19ae80d8640117866eed77acbf44b4dce2d531d6c2fef8a41b2220"
 }
