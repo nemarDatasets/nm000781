@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 38 adults performing a sentence recognition task with clear speech, noise-vocoded (simulated cochlear implant) speech, and speech in background noise. Data were acquired over left frontal and temporal cortex using a continuous-wave system at 690 and 830 nm. The recordings were converted from Homer .nirs files to BIDS-NIRS (SNIRF) to support study of frontotemporal hemodynamic responses to degraded speech.",
-  "methods_description": "Recordings were acquired with a TechEn CW7 continuous-wave fNIRS system (4 sources, 8 detectors, 690/830 nm, 25 Hz) with 13 long and 1 short channel placed over left frontal and temporal cortex relative to the 10-20 system. Participants completed sentence recognition in quiet, in background noise, and with noise-vocoded speech. Events were derived from rising edges of analog trigger channels.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adults who listened to clear, noise-vocoded (simulated cochlear implant) and background-noise speech while hemodynamic activity over left frontal and temporal cortex was measured. The recordings were collected with a TechEn CW7 system (690 and 830 nm, 25 Hz) and converted to BIDS-NIRS (SNIRF) from the original Mendeley Data release. The data support investigation of frontotemporal responses to degraded speech perception.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW7 system using 4 sources and 8 detectors (13 long and 1 short channel) at 690 and 830 nm and a 25 Hz sampling rate. The probe covered left inferior frontal and superior temporal regions, placed relative to the 10-20 system. Participants performed sentence recognition in quiet, in background noise, and with noise-vocoded speech. Events were derived from analog trigger pulses.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,11 +27,6 @@
     },
     {
       "term": "frontotemporal cortex"
-    },
-    {
-      "term": "Cochlear Implants",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
     }
   ],
   "related_identifiers": [
@@ -82,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0a7016062448a68ca7f96a8627b991990e7ff1c2a84215d56957e0fc5b49d9b3"
+  "source_hash": "bb57f18b5460b51f082bf7b59e8399ffee2a81aad42d549d8f2734ce3226bd1d"
 }
