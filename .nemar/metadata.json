@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adults who listened to clear, noise-vocoded (simulated cochlear implant) and background-noise speech while hemodynamic activity over left frontal and temporal cortex was measured. The recordings were collected with a TechEn CW7 system (690 and 830 nm, 25 Hz) and converted to BIDS-NIRS (SNIRF) from the original Mendeley Data release. The data support investigation of frontotemporal responses to degraded speech perception.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a TechEn CW7 system using 4 sources and 8 detectors (13 long and 1 short channel) at 690 and 830 nm and a 25 Hz sampling rate. The probe covered left inferior frontal and superior temporal regions, placed relative to the 10-20 system. Participants performed sentence recognition in quiet, in background noise, and with noise-vocoded speech. Events were derived from analog trigger pulses.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adults performing a sentence recognition task. Speech was presented in quiet, in background noise, and as noise-vocoded speech simulating cochlear implant hearing. Recordings were made over left frontal and temporal cortex, and the data are converted to BIDS-NIRS (SNIRF) from the original Mendeley release. The data support research on the hemodynamic response to degraded speech perception.",
+  "methods_description": "fNIRS data were acquired with a TechEn CW7 system (4 sources, 8 detectors, 690 and 830 nm, 25 Hz) covering left inferior frontal and superior temporal regions, with 13 long and 1 short channel. Participants were right-handed native English speakers aged 18-30 years who passed a hearing screening. Events were extracted from the rising edges of analog trigger channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "background noise"
     },
     {
-      "term": "frontotemporal cortex"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -77,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bb57f18b5460b51f082bf7b59e8399ffee2a81aad42d549d8f2734ce3226bd1d"
+  "source_hash": "830fa6dea7c4e7497645df9e64b8198bd9f9a16a340188398b0b4d66e531c0f6"
 }
