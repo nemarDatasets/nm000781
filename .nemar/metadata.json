@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adults performing a sentence recognition task. Speech was presented in quiet, in background noise, and as noise-vocoded speech simulating cochlear implant hearing. Recordings were made over left frontal and temporal cortex, and the data are converted to BIDS-NIRS (SNIRF) from the original Mendeley release. The data support research on the hemodynamic response to degraded speech perception.",
-  "methods_description": "fNIRS data were acquired with a TechEn CW7 system (4 sources, 8 detectors, 690 and 830 nm, 25 Hz) covering left inferior frontal and superior temporal regions, with 13 long and 1 short channel. Participants were right-handed native English speakers aged 18-30 years who passed a hearing screening. Events were extracted from the rising edges of analog trigger channels.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adults who performed a sentence recognition task. Speech was presented in quiet, in background noise, and as noise-vocoded speech that simulates cochlear implant hearing. Recordings used a TechEn CW7 system (690 and 830 nm) with a probe over left frontal and temporal cortex. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "fNIRS was recorded with a TechEn CW7 continuous-wave system (4 sources, 8 detectors, 690/830 nm, 25 Hz). The montage was placed over left frontal and temporal cortex relative to the 10-20 system. Participants completed a speech perception task with sentences in quiet, in background noise, and noise-vocoded. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,14 @@
       "term": "background noise"
     },
     {
-      "term": "hemodynamic response"
+      "term": "Cochlear Implants",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -69,7 +76,6 @@
     ".json",
     ".md",
     ".nirs",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -77,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "830fa6dea7c4e7497645df9e64b8198bd9f9a16a340188398b0b4d66e531c0f6"
+  "source_hash": "378c9e0bda9d77379f16264bf689a766248978c4762f6101b01f6d300ff77d10"
 }
