@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 38 adults who performed a sentence recognition task. Speech was presented in quiet, in background noise, and as noise-vocoded speech that simulates cochlear implant hearing. Recordings used a TechEn CW7 system (690 and 830 nm) with a probe over left frontal and temporal cortex. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
-  "methods_description": "fNIRS was recorded with a TechEn CW7 continuous-wave system (4 sources, 8 detectors, 690/830 nm, 25 Hz). The montage was placed over left frontal and temporal cortex relative to the 10-20 system. Participants completed a speech perception task with sentences in quiet, in background noise, and noise-vocoded. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "Continuous-wave fNIRS recordings from 38 adults performing a speech perception task that included sentence recognition in quiet, in background noise, and as noise-vocoded (simulated cochlear implant) speech. Data were acquired with a TechEn CW7 system (690/830 nm, 25 Hz) over left frontal and temporal cortex. This is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, supporting study of hemodynamic responses to degraded speech.",
+  "methods_description": "fNIRS was recorded with a TechEn CW7 device using 4 sources and 8 detectors (13 long and 1 short channel) over left frontal and temporal cortex, at 690 and 830 nm and 25 Hz. Participants performed sentence recognition in quiet, in background noise and with noise-vocoded speech. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "378c9e0bda9d77379f16264bf689a766248978c4762f6101b01f6d300ff77d10"
+  "source_hash": "d14f37af98c68836e0dbf336b2126147be00896c4eb72689dacb5a925cde6f51"
 }
