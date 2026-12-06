@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 Data collected for article "Examining the hemodynamic response during perception of noise-vocoded speech and speech in background noise: An image-based fNIRS study" Defenderfer et
 
+
+## Citation and contact
+
+Defenderfer, Jessica. "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study". https://data.mendeley.com/datasets/4cjgvyg5p2. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: mendeley (mendeley:4cjgvyg5p2)
@@ -17,6 +22,17 @@ Data collected for article "Examining the hemodynamic response during perception
 - Publication year: 2019
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1016/j.neuroimage.2021.118385 (Frontotemporal activation differs between perception of simulated cochlear implant speech and speech in background noise: An image-based fNIRS study) [paper link (confirmed, reverse;title)]
+
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The Institutional Review Board of the University of Tennessee Knoxville approved the experimental protocol and plan of research.
+
+
+## At a glance
+
+- 38 participant(s); 38 SNIRF recording(s); task(s): speechperception; device (sidecar): TechEn CW7; sampling 25.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
