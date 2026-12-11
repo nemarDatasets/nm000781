@@ -1,23 +1,9 @@
-# sourcedata of this NEMAR copy
+# Source provenance
 
-## mendeley_4cjgvyg5p2/: the original release, exactly as downloaded
+- Source title: Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study
+- Source DOI: https://doi.org/10.17632/4cjgvyg5p2.1 (Version `1`)
+- Source URL: https://data.mendeley.com/datasets/4cjgvyg5p2/1
+- Creators (repository metadata): Defenderfer, Jessica
+- Licence: CC-BY-4.0
 
-- Source: mendeley mendeley:4cjgvyg5p2, DOI https://doi.org/10.17632/4cjgvyg5p2, URL https://data.mendeley.com/datasets/4cjgvyg5p2
-- Title (repository metadata): Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study
-- Retrieved: 2026-11-03T23:08:17Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 38 of 38 original files (446,173,586 of 446,173,586 bytes), same relative paths as released.
-- Checksums: mendeley_4cjgvyg5p2/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 38}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 40 files) are not part of the release and are not included.
-
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: mendeley_4cjgvyg5p2/EXCLUDED.tsv.
-- Dates and times: 0 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
-## Paper
-
-- Not included as PDF (licence_not_allowed: the open-access licence does not allow redistribution (CC BY-NC-ND, cc by-nc-nd, cc-by-nc-nd, public-domain)). Citation: Frontotemporal activation differs between perception of simulated cochlear implant speech and speech in background noise: An image-based fNIRS study, NeuroImage 2021, https://doi.org/10.1016/j.neuroimage.2021.118385.
-
+Original upstream archives, non-BIDS native files, auxiliary documents, and subject-mapping crosswalks are omitted from `sourcedata/` in this BIDS deposit and remain available from the upstream repository above.

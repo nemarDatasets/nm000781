@@ -7,8 +7,8 @@
     "Defenderfer, Jessica"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.17632/4cjgvyg5p2",
-    "https://data.mendeley.com/datasets/4cjgvyg5p2",
+    "https://doi.org/10.17632/4cjgvyg5p2.1",
+    "https://data.mendeley.com/datasets/4cjgvyg5p2/1",
     "https://doi.org/10.1016/j.neuroimage.2021.118385"
   ],
   "GeneratedBy": [
@@ -21,16 +21,17 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.17632/4cjgvyg5p2",
-      "URL": "https://data.mendeley.com/datasets/4cjgvyg5p2"
+      "DOI": "10.17632/4cjgvyg5p2.1",
+      "URL": "https://data.mendeley.com/datasets/4cjgvyg5p2/1",
+      "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroimage.2021.118385).",
+  "HowToAcknowledge": "Please cite Defenderfer, J. et al. (2021), NeuroImage (https://doi.org/10.1016/j.neuroimage.2021.118385) and Defenderfer, Jessica (2019), \"Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study\" (Mendeley Data Version 1, https://doi.org/10.17632/4cjgvyg5p2.1).",
   "EthicsApprovals": [
     "The Institutional Review Board of the University of Tennessee Knoxville approved the experimental protocol and plan of research."
   ],
   "Funding": [
     "NIH, R01HD092484"
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }

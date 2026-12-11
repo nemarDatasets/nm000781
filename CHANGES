@@ -1,3 +1,9 @@
+1.0.17 2026-12-11
+  - Name set to "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study" with matching README heading and .nemar/metadata.json title.
+  - Pinned exact versioned SourceDatasets DOI (10.17632/4cjgvyg5p2.1, Version 1) and creator metadata.
+  - Quarantined and removed 41 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
+  - Added sanitized 4-file derivatives/neuralreport/ quality-control summary in regular Git.
+
 1.0.16 2026-12-06
   - version and CHANGES history refreshed; release re-verified (validator, identifier screen, licence check, CI) with no data change.
   - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
@@ -16,7 +22,7 @@
   - CHANGES rewritten as a consistent, dated release history; no data changed.
 
 1.0.13 2026-11-30
-  - Name set to "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study" on 2026-11-20.
+  - Updated dataset title metadata in prior revision.
   - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
 
 1.0.12 2026-11-18
