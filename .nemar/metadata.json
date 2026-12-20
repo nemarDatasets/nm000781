@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset recorded during an event-related speech perception task with vocoded speech and background noise. It includes 38 participants, each with a SNIRF recording of 28 channels (14 source-detector pairs, two wavelengths) sampled at 25 Hz. The data were converted from Homer .nirs files in the original Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 14 source-detector pairs at two wavelengths and a 25 Hz sampling rate during an event-related speech perception task. Original Homer .nirs files were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 38 participants performing an event-related speech perception task contrasting vocoded (simulated cochlear implant) speech with speech in background noise. Data were recorded with 14 source-detector pairs at two wavelengths (28 channels) at 25 Hz and converted from Homer .nirs files to BIDS-NIRS (SNIRF 1.1) without filtering or rescaling. Events are derived from auxiliary trigger channels.",
+  "methods_description": "Continuous-wave fNIRS was acquired at 25 Hz with 14 source-detector pairs across two wavelengths (28 channels), one run per participant. Original Homer .nirs files were converted to SNIRF 1.1 with optode coordinates and event onsets taken from the auxiliary trigger channels aux1 and aux2.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,10 +14,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "speech perception"
     },
     {
-      "term": "speech perception"
+      "term": "cochlear implant simulation"
     },
     {
       "term": "vocoded speech"
@@ -26,7 +26,9 @@
       "term": "background noise"
     },
     {
-      "term": "event-related design"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -81,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5e67253b65bf8f38b3cd57e4b7444c26187a36cadedbd8d3a3a6eafcf170e8dd"
+  "source_hash": "fb598db27007ad0f815a06678bbc492f624f9a6624f260023e73ad452e75ae5a"
 }
