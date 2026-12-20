@@ -46,10 +46,11 @@ nm000781/
 ├── participants.tsv
 ├── participants.json
 ├── task-speechperception_events.json
-├── sub-S1001/ .. sub-S1040/      # 38 participant directories (S1002 and S1015 absent upstream; 38 SNIRF runs)
+├── sub-S1001/ .. sub-S1040/      # 38 participant directories (S1002 and S1015 absent upstream)
+│   └── nirs/                     # 38 runs: *_nirs.snirf, *_nirs.json, *_channels.tsv, *_events.tsv, *_coordsystem.json, *_optodes.tsv
 ├── derivatives/
 │   ├── fnirs-montage/            # Optode and channel montage coordinate tables
-│   └── neuralreport/             # 4-file NeuralReport QC summary (23.24 h)
+│   └── neuralreport/             # dataset_description.json, README.md, summary.json, report.html
 ├── code/                         # Sanitized conversion, pipeline, paper_match, processing, and QC scripts
 └── sourcedata/
     ├── LICENCE-source.txt
