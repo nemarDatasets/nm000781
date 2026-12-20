@@ -13,6 +13,6 @@
  "size_gb": "0.45",
  "n_files": "38",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/4cjgvyg5p2",
+ "local_path": "<PATH_TO_DATA>",
  "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study"
 }

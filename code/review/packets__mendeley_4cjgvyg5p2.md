@@ -1,9 +1,9 @@
 # Review packet: mendeley_4cjgvyg5p2
 
 - cid: mendeley:4cjgvyg5p2 | family: homer_nirs | census format: nirs | device: unknown | licence: CC-BY-4.0 | census hours 23.24 | census participants 38
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_4cjgvyg5p2/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids (commit fc1fc6c232)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids/configs/mendeley_4cjgvyg5p2.json
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit fc1fc6c232)
+- dataset config: <PATH_TO_DATA>
 
 ## Gate report
 ```json

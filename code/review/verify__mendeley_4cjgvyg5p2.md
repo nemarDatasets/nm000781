@@ -1,5 +1,5 @@
 VERIFY: RESOLVED
-Verifier: lane 7 code A, 2026-11-05T07:02Z. STATE gated_ok (fb-l7a-a1-0638), snapshot fc1fc6c232 (commit fc1fc6c). Tree R6/work/mendeley_4cjgvyg5p2/bids; readers.py read_homer_nirs now honours aux_columns/aux_threshold (analog rising edges).
+Verifier: lane 7 code A, 2026-11-05T07:02Z. STATE gated_ok (fb-l7a-a1-0638), snapshot fc1fc6c232 (commit fc1fc6c). Tree R6<PATH_TO_DATA>/bids; readers.py read_homer_nirs now honours aux_columns/aux_threshold (analog rising edges).
 1 (P1) RESOLVED 38 events.tsv (one per subject), 14719 events = gate expected 14719 (reader aux pulses); reader note "events from rising edges of analog aux trigger rows ... first sample above 1.5"; README Events has no "carry no event markers" sentence (events_note: about 195 and 194 pulses per recording on aux1/aux2).
 
 --- previous ---

@@ -16,5 +16,7 @@
  "known_gaps": [
   "The release has 38 recordings; the paper reports 39 participants.",
   "The condition of each trial (vocoded speech / speech in noise levels) is not stored in the fNIRS files."
- ]
+ ],
+ "name": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
+ "license": "CC-BY-4.0"
 }

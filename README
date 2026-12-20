@@ -2,7 +2,7 @@
 
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study" (`10.17632/4cjgvyg5p2.1`, Version `1`, https://data.mendeley.com/datasets/4cjgvyg5p2/1). This BIDS-NIRS conversion includes all 38 participants and all 38 event-related speech-perception fNIRS SNIRF recordings (`task-speechperception`, 28 channels: 14 source-detector pairs across two wavelengths at 25.0 Hz) converted from the Homer `.nirs` files in Mendeley Data `10.17632/4cjgvyg5p2.1` (Version 1). Redundant raw `.nirs` files under `sourcedata/mendeley_4cjgvyg5p2/` and `sourcedata/subject_map.tsv` are omitted.
+BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functional near-infrared spectroscopy (fNIRS) release **"Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study"** (`10.17632/4cjgvyg5p2.1`, Version `1`, https://data.mendeley.com/datasets/4cjgvyg5p2/1). This release includes all `38` participants (`sub-S1001` through `sub-S1040`, with codes `S1002` and `S1015` absent in the upstream Mendeley archive) and all `38` event-related speech-perception fNIRS SNIRF recordings (`task-speechperception`, `28` channels per recording: `14` source-detector pairs across two wavelengths sampled at `25 Hz`) converted without filtering or rescaling from the upstream Homer `.nirs` files.
 
 ## Source and citation
 
@@ -11,29 +11,47 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **Source URL**: https://data.mendeley.com/datasets/4cjgvyg5p2/1
 - **Pinned source version**: `1`
 - **Creators (repository metadata)**: Defenderfer, Jessica
-- **Licence**: `CC-BY-4.0`
-- **How to cite**: Please cite Defenderfer, J. et al. (2021), NeuroImage (https://doi.org/10.1016/j.neuroimage.2021.118385) and Defenderfer, Jessica (2019), "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study" (Mendeley Data Version 1, https://doi.org/10.17632/4cjgvyg5p2.1).
+- **Licence**: `CC-BY-4.0` (full official text in `LICENSE`)
+- **How to cite**: Please cite Defenderfer, J. et al. (2021), *NeuroImage*, https://doi.org/10.1016/j.neuroimage.2021.118385, and Defenderfer, Jessica (2019), "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study" (Mendeley Data Version 1, https://doi.org/10.17632/4cjgvyg5p2.1).
 
 ## Dataset summary (measured at HEAD)
 
-- **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
-- **Participants**: 38 (`participants.tsv` columns: `participant_id`)
-- **SNIRF recordings**: 38 files (`23.24` hours total)
-- **BIDS task labels**: `n/a`
-- **Channels per recording**: 28 optical channels (2 wavelengths)
-- **Sampling frequency**: 25 Hz
-- **Header acquisition dates (`MeasurementDate`)**: `unknown` (coarsened so no day-level acquisition dates are retained)
+- **Modality**: Raw continuous-wave functional near-infrared spectroscopy (`DatasetType: "raw"`, `nirs`, SNIRF 1.1)
+- **Participants**: `38` (`sub-S1001`..`sub-S1040`, 0 BIDS session levels; `participants.tsv` column: `participant_id`; note that the companion *NeuroImage* article reports 39 participants whereas the public Mendeley archive contains 38 recordings)
+- **SNIRF recordings**: `38` recordings (`1` run per participant; `23.24` hours total)
+- **BIDS task label**: `speechperception` (`task-speechperception`; events in `*_events.tsv` capture rising edges of analog auxiliary trigger channels `aux1` and `aux2` from the Homer `.nirs` files)
+- **Channels per recording**: `28` optical `NIRSCWAMPLITUDE` channels per recording (`14` source-detector pairs x `2` wavelengths)
+- **Sampling frequency**: `25 Hz` (`25.0 Hz`)
+- **Header acquisition dates (`MeasurementDate`)**: `unknown` (scrubbed so no day-level acquisition dates are retained)
 
 ## Licence and ethics
 
-- **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream release.
-- **Ethics**: Approved by the Institutional Review Board of the University of Tennessee Knoxville (verbatim quote from Defenderfer et al. 2021, NeuroImage).
+- **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream Mendeley Data release (`LICENSE`).
+- **Ethics**: `"The Institutional Review Board of the University of Tennessee Knoxville approved the experimental protocol and plan of research."` (verbatim from Defenderfer et al., 2021, *NeuroImage*, `doi:10.1016/j.neuroimage.2021.118385`).
 
-## Quality-control derivatives
+## Conversion, derivatives, and `sourcedata/` inventory
 
-- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`) tracked in regular Git under the dataset's `CC-BY-4.0` licence; `derivatives/fnirs-montage/` holds optode montage coordinates.
+- Continuous-wave optical time-series samples (`d`), time vectors (`t`), optode/probe coordinates (`SD`), and auxiliary pulse event onsets (`aux1`/`aux2`) were converted from Homer `.nirs` to BIDS-NIRS SNIRF 1.1 without filtering, resampling, or rescaling (`code/` holds the sanitized conversion, pipeline, paper-match, processing, and QC scripts).
+- `sourcedata/` retains **2 plain-text provenance files**: `sourcedata/README` and `sourcedata/LICENCE-source.txt`. Redundant raw `.nirs` copies and converter crosswalk tables are omitted from `sourcedata/` and remain available from Mendeley Data (`10.17632/4cjgvyg5p2.1`).
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`), and `derivatives/fnirs-montage/` holds optode and channel montage tables.
 
-## Conversion and provenance notes
+## Directory layout
 
-- Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
-- All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.
+```text
+nm000781/
+├── dataset_description.json
+├── README
+├── CHANGES
+├── LICENSE
+├── participants.tsv
+├── participants.json
+├── task-speechperception_events.json
+├── sub-S1001/ .. sub-S1040/      # 38 participant directories (S1002 and S1015 absent upstream; 38 SNIRF runs)
+├── derivatives/
+│   ├── fnirs-montage/            # Optode and channel montage coordinate tables
+│   └── neuralreport/             # 4-file NeuralReport QC summary (23.24 h)
+├── code/                         # Sanitized conversion, pipeline, paper_match, processing, and QC scripts
+└── sourcedata/
+    ├── LICENCE-source.txt
+    └── README
+```
