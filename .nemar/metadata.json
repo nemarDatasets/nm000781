@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 38 participants performing an event-related speech perception task with vocoded speech and background noise. It is a BIDS-NIRS (SNIRF 1.1) conversion of the public Mendeley Data release, containing 28 optical channels (14 source-detector pairs at two wavelengths) sampled at 25 Hz. Events are derived from auxiliary trigger channels in the original Homer files.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz with 14 source-detector pairs at two wavelengths (28 channels) during an event-related speech perception task. The original Homer .nirs files were converted to SNIRF 1.1 without filtering or rescaling, and events were extracted from the rising edges of the analog auxiliary trigger channels aux1 and aux2.",
+  "description": "BIDS-NIRS conversion of a public continuous-wave functional near-infrared spectroscopy (fNIRS) dataset from an event-related speech perception study comparing vocoded (simulated cochlear implant) speech with speech in background noise. It includes 38 participants, each with one SNIRF recording of 14 source-detector pairs at two wavelengths sampled at 25 Hz. Event onsets were derived from the analog auxiliary trigger channels of the original Homer .nirs files.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz with 14 source-detector pairs (28 channels across two wavelengths) during an event-related speech perception task. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or rescaling, and events were extracted from rising edges of auxiliary trigger channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,6 +17,9 @@
       "term": "speech perception"
     },
     {
+      "term": "cochlear implant simulation"
+    },
+    {
       "term": "vocoded speech"
     },
     {
@@ -26,9 +29,6 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "21a3120d5db0601818a691e51ffe9aa972f8cf4566795c1f126bc36c9a83dd2e"
+  "source_hash": "d09a6ea3fd35ed9dddd4ddf6cb6e379706bfeb06ee42f75bb9c6006d94499471"
 }
