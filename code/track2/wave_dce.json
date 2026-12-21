@@ -11,7 +11,7 @@
   "D": {
    "base_commit": "ee6490dd9d184fbb6debb7489e8636d69df08e33",
    "code_manifest_sha256": "2e1aa239dfea51c16b489783b3bb41936745bc5388397bfa3af5748df59872d9",
-   "code_version": "geomd0_v36",
+   "code_version": "1.0.36",
    "files_sha256": {
     "derivatives/fnirs-montage/README.md": "ca80d953180a274982eaaf1400841d07ab37a879ccd5291d1b3af0acd2d8f72b",
     "derivatives/fnirs-montage/dataset_description.json": "91ce5e7cd69acf90090b708abf657f278169dce3e0035cdfdd50545a0a168e8f",
@@ -100,7 +100,7 @@
    "manifest_sha256": "082c1a88653a4f02598d6837888a4a1a30ae8cac0416800b4e95e4d815870b6a",
    "path": "<PATH_TO_DATA>",
    "qa": {
-    "detail": "PASS entry tiers ['T5'] (entry code geomd0_v36, utc 2026-11-12T02:07:45Z, status final under the revised rule: every READY tree of this code )",
+    "detail": "PASS entry tiers ['T5'] (entry code 1.0.36, utc 2026-11-12T02:07:45Z, status final under the revised rule: every READY tree of this code )",
     "pass_json": "<PATH_TO_DATA>",
     "pass_json_sha256": "933523ef92ecd41aa8bc6e4df9c22e891be9b2ce0aed9b5a8843d47e54b8376a",
     "state": "pass"
@@ -153,10 +153,10 @@
   "D": {
    "base_commit": "ee6490dd9d184fbb6debb7489e8636d69df08e33",
    "bytes": 120421,
-   "code_version": "geomd0_v36",
+   "code_version": "1.0.36",
    "n_files": 83,
    "qa": {
-    "detail": "PASS entry tiers ['T5'] (entry code geomd0_v36, utc 2026-11-12T02:07:45Z, status final under the revised rule: every READY tree of this code )",
+    "detail": "PASS entry tiers ['T5'] (entry code 1.0.36, utc 2026-11-12T02:07:45Z, status final under the revised rule: every READY tree of this code )",
     "pass_json": "<PATH_TO_DATA>",
     "pass_json_sha256": "933523ef92ecd41aa8bc6e4df9c22e891be9b2ce0aed9b5a8843d47e54b8376a",
     "state": "pass"

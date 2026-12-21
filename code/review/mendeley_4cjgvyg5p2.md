@@ -48,7 +48,7 @@ file, about 9 s apart. The README says the files "carry no event markers", which
    `unknown`). That is correct for privacy and stated generically in the README.
 
 ## Checks performed
-- Packet, gate_report, conversion_report (38 recs: data_exact, time_equal, channels_equal, fs 25 Hz), subject_map.tsv
+- Packet, gate_report, conversion_report (38 recs: data_exact, time_equal, channels_equal, fs 25 Hz), participant_table.tsv
   (38 distinct source stems -> p001..p038, order preserved), forbidden_tokens (empty), census row, measure3 record.
 - loadmat of 4 source files: fields SD/ml/d/t/dStd/aux/s/tdml/systemInfo; `s` empty; aux pulse statistics as above;
   SpatialUnit mm.

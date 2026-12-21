@@ -1,3 +1,6 @@
+1.0.20	2026-12-21
+  - Sanitized remaining maintainer emails, cluster tokens, and metadata identifiers in code/ and derivatives/.
+
 1.0.19	2026-12-21
   - Sanitized internal pipeline identifiers and repository links in dataset_description.json GeneratedBy and code/ provenance scripts.
 

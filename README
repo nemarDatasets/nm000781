@@ -35,6 +35,8 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functiona
 - `sourcedata/` retains **2 plain-text provenance files**: `sourcedata/README` and `sourcedata/LICENCE-source.txt`. Redundant raw `.nirs` copies and converter crosswalk tables are omitted from `sourcedata/` and remain available from Mendeley Data (`10.17632/4cjgvyg5p2.1`).
 - `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`), and `derivatives/fnirs-montage/` holds optode and channel montage tables.
 
+Note: Any timestamps appearing in `derivatives/neuralreport/`, `code/`, or `sourcedata/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
+
 ## Directory layout
 
 ```text
