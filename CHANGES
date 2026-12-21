@@ -1,3 +1,6 @@
+1.0.19	2026-12-21
+  - Sanitized internal pipeline identifiers and repository links in dataset_description.json GeneratedBy and code/ provenance scripts.
+
 1.0.18	2026-12-20
   - Wrote official NEMAR CC-BY-4.0 LICENSE text matching dataset_description.json License.
   - Replaced hardcoded workstation/cluster paths in code/ with <PATH_TO_DATA> placeholders and aligned dataset_text.py and mendeley_4cjgvyg5p2.json Name/License metadata.
