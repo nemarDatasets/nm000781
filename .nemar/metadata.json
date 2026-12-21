@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "description": "BIDS-NIRS conversion of a public continuous-wave functional near-infrared spectroscopy (fNIRS) dataset from an event-related speech perception study comparing vocoded (simulated cochlear implant) speech with speech in background noise. It includes 38 participants, each with one SNIRF recording of 14 source-detector pairs at two wavelengths sampled at 25 Hz. Event onsets were derived from the analog auxiliary trigger channels of the original Homer .nirs files.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz with 14 source-detector pairs (28 channels across two wavelengths) during an event-related speech perception task. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or rescaling, and events were extracted from rising edges of auxiliary trigger channels.",
+  "description": "A BIDS-NIRS conversion of a functional near-infrared spectroscopy (fNIRS) dataset from an event-related speech-perception study comparing vocoded (simulated cochlear implant) speech with speech in background noise. It includes 38 participants, each with one SNIRF recording of 28 channels (14 source-detector pairs at two wavelengths) sampled at 25 Hz. Events are derived from the auxiliary trigger channels in the original Homer .nirs files.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz with 14 source-detector pairs at two wavelengths, giving 28 channels per recording. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or rescaling. Events were extracted from the rising edges of the analog auxiliary trigger channels aux1 and aux2.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d09a6ea3fd35ed9dddd4ddf6cb6e379706bfeb06ee42f75bb9c6006d94499471"
+  "source_hash": "5c76916a9937893cfd63cb0dffa2741e90b503d13adb9749c716646305290005"
 }
