@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "description": "A BIDS-NIRS conversion of a functional near-infrared spectroscopy (fNIRS) dataset from an event-related speech-perception study comparing vocoded (simulated cochlear implant) speech with speech in background noise. It includes 38 participants, each with one SNIRF recording of 28 channels (14 source-detector pairs at two wavelengths) sampled at 25 Hz. Events are derived from the auxiliary trigger channels in the original Homer .nirs files.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz with 14 source-detector pairs at two wavelengths, giving 28 channels per recording. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or rescaling. Events were extracted from the rising edges of the analog auxiliary trigger channels aux1 and aux2.",
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 38 participants performing an event-related speech perception task involving vocoded speech and background noise. Data were converted from the public Mendeley Data release (Homer .nirs files) to BIDS-NIRS (SNIRF 1.1) without filtering or rescaling. Each recording has 28 channels (14 source-detector pairs at two wavelengths) sampled at 25 Hz, with events derived from auxiliary trigger channels.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 14 source-detector pairs at two wavelengths (28 channels) at a 25 Hz sampling rate during an event-related speech perception task. Events were extracted from the rising edges of analog auxiliary trigger channels (aux1, aux2) in the original Homer .nirs files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,13 +17,13 @@
       "term": "speech perception"
     },
     {
-      "term": "cochlear implant simulation"
-    },
-    {
       "term": "vocoded speech"
     },
     {
       "term": "background noise"
+    },
+    {
+      "term": "event-related design"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5c76916a9937893cfd63cb0dffa2741e90b503d13adb9749c716646305290005"
+  "source_hash": "8c4f7d265a8a1ea7eeafabc7188c8f6a94d0cf36dc886a5012e042e563fee986"
 }
