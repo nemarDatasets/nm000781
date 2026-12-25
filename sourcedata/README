@@ -1,9 +1,0 @@
-# Source provenance
-
-- Source title: Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study
-- Source DOI: https://doi.org/10.17632/4cjgvyg5p2.1 (Version `1`)
-- Source URL: https://data.mendeley.com/datasets/4cjgvyg5p2/1
-- Creators (repository metadata): Defenderfer, Jessica
-- Licence: CC-BY-4.0
-
-Original upstream archives, non-BIDS native files, auxiliary documents, and subject-mapping crosswalks are omitted from `sourcedata/` in this BIDS deposit and remain available from the upstream repository above.

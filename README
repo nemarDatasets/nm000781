@@ -1,5 +1,7 @@
 # Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Overview and scope of this NEMAR deposit
 
 BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functional near-infrared spectroscopy (fNIRS) release **"Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study"** (`10.17632/4cjgvyg5p2.1`, Version `1`, https://data.mendeley.com/datasets/4cjgvyg5p2/1). This release includes all `38` participants (`sub-S1001` through `sub-S1040`, with codes `S1002` and `S1015` absent in the upstream Mendeley archive) and all `38` event-related speech-perception fNIRS SNIRF recordings (`task-speechperception`, `28` channels per recording: `14` source-detector pairs across two wavelengths sampled at `25 Hz`) converted without filtering or rescaling from the upstream Homer `.nirs` files.
