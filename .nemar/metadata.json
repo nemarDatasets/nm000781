@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 38 participants performing an event-related speech perception task involving vocoded (simulated cochlear implant) speech and speech in background noise. Data were acquired with 14 source-detector pairs at two wavelengths sampled at 25 Hz and converted from Homer .nirs files to BIDS-NIRS (SNIRF 1.1). The dataset supports investigation of frontotemporal cortical activation during degraded speech perception.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz with 14 source-detector pairs (28 channels across two wavelengths) during an event-related speech perception task. Event onsets were derived from rising edges of analog auxiliary trigger channels (aux1, aux2). Data were converted from Homer .nirs files to SNIRF without filtering, resampling, or rescaling.",
+  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset in which 38 adults listened to and repeated Hearing in Noise Test sentences. Stimuli were presented in quiet, as 8-channel vocoded speech, and in background noise at different intelligibility levels, using an event-related design. Recordings were made over left frontal and temporal cortex at 25 Hz with 14 source-detector pairs at two wavelengths.",
+  "methods_description": "Data were acquired with a TechEn CW7 continuous-wave system (4 sources, 8 detectors, 690 and 830 nm) over the left hemisphere near T3, F3 and F7. Each trial consisted of a sentence, a click cue and a spoken repetition, with 170 trials per participant presented in randomized condition blocks. Homer .nirs files were converted to SNIRF 1.1 without filtering or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,17 +17,18 @@
       "term": "speech perception"
     },
     {
-      "term": "cochlear implant simulation"
-    },
-    {
       "term": "vocoded speech"
     },
     {
       "term": "background noise"
     },
     {
+      "term": "cochlear implant simulation"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -83,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "27375d57b6ca8fe363d82bc3875f12d376ef212084608e2430b50e44bcebacb3"
+  "source_hash": "1979aa69c577426a94e28038722ab44ee109b63aca30f9b66b07cecace1409b7"
 }
