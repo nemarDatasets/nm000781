@@ -31,12 +31,12 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functiona
 - **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream Mendeley Data release (`LICENSE`).
 - **Ethics**: `"The Institutional Review Board of the University of Tennessee Knoxville approved the experimental protocol and plan of research."` (verbatim from Defenderfer et al., 2021, *NeuroImage*, `doi:10.1016/j.neuroimage.2021.118385`).
 
-## Conversion, derivatives, and `sourcedata/` inventory
+## Conversion and derivatives
 
 - Continuous-wave optical time-series samples (`d`), time vectors (`t`), optode/probe coordinates (`SD`), and auxiliary pulse event onsets (`aux1`/`aux2`) were converted from Homer `.nirs` to BIDS-NIRS SNIRF 1.1 without filtering, resampling, or rescaling (`code/` holds the sanitized conversion, pipeline, paper-match, processing, and QC scripts).
 - `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`), and `derivatives/fnirs-montage/` holds optode and channel montage tables.
 
-Note: Any timestamps appearing in `derivatives/neuralreport/`, `code/`, or `sourcedata/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
+Note: Any timestamps appearing in `derivatives/neuralreport/`, `code/` reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
 
 ## Directory layout
 
@@ -55,7 +55,10 @@ nm000781/
 │   ├── fnirs-montage/            # Optode and channel montage coordinate tables
 │   └── neuralreport/             # dataset_description.json, README.md, summary.json, report.html
 ├── code/                         # Sanitized conversion, pipeline, paper_match, processing, and QC scripts
-└── sourcedata/
-    ├── LICENCE-source.txt
     └── README
 ```
+
+## Task conditions and optode layout
+
+- **Events (`*_events.tsv`)**: Event-related vocoding/background-noise speech perception triggers recorded on auxiliary channels (`aux1`, value `1.0`; `aux2`, value `2.0`). Onsets are in seconds from recording start (`duration` is `n/a` in the source triggers).
+- **Optode layout (`*_optodes.tsv`)**: Source (`S*`) and detector (`D*`) positions are stored in 2D coordinates (`x`, `y` provided; `z` and template coordinates are `n/a`).
