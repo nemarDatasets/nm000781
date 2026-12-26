@@ -60,7 +60,7 @@ Conditions and procedure below are summarised from Defenderfer et al. (2021), *N
 
 - Continuous-wave optical time-series samples (`d`), time vectors (`t`), optode/probe coordinates (`SD`), and auxiliary pulse event onsets (`aux1`/`aux2`) were converted from Homer `.nirs` to BIDS-NIRS SNIRF 1.1 without filtering, resampling, or rescaling (`code/` holds the sanitized conversion, pipeline, paper-match, processing, and QC scripts).
 - `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`), and `derivatives/fnirs-montage/` holds optode and channel montage tables.
-- The original Homer `.nirs` files are not included in this copy. They are available from the source record (https://data.mendeley.com/datasets/4cjgvyg5p2/1). To re-run `code/conversion/run.sh`, download them first into `sourcedata/mendeley_4cjgvyg5p2/`.
+- The original Homer `.nirs` files are not included in this copy. They are available from the source record (https://data.mendeley.com/datasets/4cjgvyg5p2/1). To re-run `code/conversion/run.sh`, download them first into the input folder named in the header of that script.
 - `code/paper_match/MATCH.md` compares the deposit with the article, fact by fact.
 
 Note: Any timestamps in `derivatives/neuralreport/` or `code/` reflect automated QC processing or upstream retrieval times, not participant recording dates.
