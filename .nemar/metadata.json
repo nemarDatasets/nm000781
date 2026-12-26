@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset in which 38 adults listened to and repeated Hearing in Noise Test sentences. Stimuli were presented in quiet, as 8-channel vocoded speech, and in background noise at different intelligibility levels, using an event-related design. Recordings were made over left frontal and temporal cortex at 25 Hz with 14 source-detector pairs at two wavelengths.",
-  "methods_description": "Data were acquired with a TechEn CW7 continuous-wave system (4 sources, 8 detectors, 690 and 830 nm) over the left hemisphere near T3, F3 and F7. Each trial consisted of a sentence, a click cue and a spoken repetition, with 170 trials per participant presented in randomized condition blocks. Homer .nirs files were converted to SNIRF 1.1 without filtering or rescaling.",
+  "description": "BIDS-NIRS conversion of a continuous-wave functional near-infrared spectroscopy dataset of 38 healthy adults performing an event-related sentence repetition task. Participants heard HINT sentences presented in quiet, vocoded, or background-noise conditions at high and low intelligibility. Recordings were made over left frontal and temporal cortex with 14 source-detector pairs at 25 Hz. Note: the events files contain pulses from two auxiliary trigger channels (aux1, aux2) whose meaning is not documented in the source archive, so the markers cannot be mapped to experimental conditions from this deposit alone.",
+  "methods_description": "fNIRS data were acquired with a TechEn CW7 continuous-wave system (4 sources, 8 detectors, 690 and 830 nm) over left frontal and temporal regions (T3, F3, F7). Participants listened to a sentence, waited for a click, and repeated it aloud across 170 event-related trials grouped in randomized condition blocks. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,7 @@
       "term": "background noise"
     },
     {
-      "term": "cochlear implant simulation"
+      "term": "auditory cortex"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -84,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1979aa69c577426a94e28038722ab44ee109b63aca30f9b66b07cecace1409b7"
+  "source_hash": "456fe03bac58d20e13bc9b1edc64c9c7e3bf6882850b1c2a4cfea4e04d73b5ce"
 }
