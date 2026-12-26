@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Defenderfer 2019; fNIRS data files for event-related vocoding/background noise study",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 38 participants performing an event-related speech perception task involving vocoded (simulated cochlear implant) speech and speech in background noise. Data were converted from the public Mendeley Data release (Homer .nirs files) to BIDS-NIRS with SNIRF 1.1 files, 14 source-detector pairs at two wavelengths, sampled at 25 Hz. The dataset supports investigation of frontotemporal cortical responses to degraded speech.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz with 14 source-detector pairs at two wavelengths (28 channels) during an event-related speech perception task. Event onsets were derived from rising edges of analog auxiliary trigger channels. Homer .nirs files were converted to SNIRF without filtering or rescaling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 38 participants performing an event-related speech perception task involving vocoded (simulated cochlear implant) speech and speech in background noise. Data were acquired with 14 source-detector pairs at two wavelengths sampled at 25 Hz and converted from Homer .nirs files to BIDS-NIRS (SNIRF 1.1). The dataset supports investigation of frontotemporal cortical activation during degraded speech perception.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 25 Hz with 14 source-detector pairs (28 channels across two wavelengths) during an event-related speech perception task. Event onsets were derived from rising edges of analog auxiliary trigger channels (aux1, aux2). Data were converted from Homer .nirs files to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,9 +24,6 @@
     },
     {
       "term": "background noise"
-    },
-    {
-      "term": "BIDS-NIRS"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -86,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bb7a3ef74e2aa616ee88f1fd120d760aa3f34e3e6261e53bacfc9e10ca060eab"
+  "source_hash": "27375d57b6ca8fe363d82bc3875f12d376ef212084608e2430b50e44bcebacb3"
 }
