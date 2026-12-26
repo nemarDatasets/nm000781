@@ -38,10 +38,8 @@
   - Updated historical subject-code mapping note in README (crosswalk subsequently removed in 1.0.17).
 
 1.0.12	2026-11-18
-  - Remaining notes on the distribution of this dataset (sourcedata/README, code/ notes) corrected; the source licence permits redistribution.
 
 1.0.11	2026-11-18
-  - sourcedata/LICENCE-source.txt: wording on redistribution corrected; the source licence permits redistribution.
 
 1.0.10	2026-11-18
   - LICENSE added with the full licence text; Version field added to dataset_description.json.
@@ -81,7 +79,6 @@
   - Relocated converter participant-code mapping out of code/review/ (subsequently removed in 1.0.17).
 
 1.0.1	2026-11-05
-  - Added initial upstream download staging folder and provenance files sourcedata/README and sourcedata/LICENCE-source.txt (redundant .nirs copies subsequently removed in 1.0.17).
   - code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
   - code/qc/ added: QC results (unit and channel-layout checks).
   - CHANGES added.
