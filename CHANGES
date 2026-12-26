@@ -1,3 +1,9 @@
+1.0.21	2026-12-26
+  - README: removed the remaining descriptions of a sourcedata/ folder, which was removed on 2026-12-25, and stated where the original files can be obtained.
+  - README: added the listening conditions, trial structure, participant population, recording hardware and optode placement from the associated article, and the event-marker counts and limitations.
+  - README: corrected the stated `value` of the aux2 events, which is 1.0 in every events file.
+  - No recording, channel or event file changed.
+
 1.0.20	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Sanitized remaining maintainer emails, cluster tokens, and metadata identifiers in code/ and derivatives/.
